@@ -1,6 +1,6 @@
 # Los 25 conceptos de Claude para quienes no programan
 
-[![Los 25 conceptos de Claude](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Los 25 conceptos de Claude](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
@@ -10,7 +10,7 @@ Esta guêÂ­a explica, en lenguaje simple, los 25 recursos de Claude (el asis
 
 ## ê°Å¸ââ GuêÂ­a
 
-PêÂ¡gina completa: **https://linnoff88-dev.github.io/
+PêÂ¡gina completa: **https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/
 
 ## Las 5 partes
 
@@ -28,14 +28,14 @@ Datos verificados en las pêÂ¡ginas oficiales (claude.com, code.claude.com, 
 
 | # | Paso | QuiêÂ©n lo hace | Comando / dêÂ³nde |
 |---|---|---|---|
-| 1 | Recopilar y verificar los datos en las pêÂ¡ginas oficiales (quêÂ© estêÂ¡ confirmado, quêÂ© difiere o quêÂ© no se encontrêÂ³) | ê°Å¸Â§Â  sesiêÂ³n | `longrun/<data>-claude-25-conceitos/FATOS.md` (en el proyecto wifi) |
+| 1 | Recopilar y verificar los datos en las pêÂ¡ginas oficiales (quêÂ© estêÂ¡ confirmado, quêÂ© difiere o quêÂ© no se encontrêÂ³) | ê°Å¸Â§Â  sesiêÂ³n | `longrun/<data>-arckhe-claude-25-conceitos/FATOS.md` (en el proyecto wifi) |
 | 2 | Generar la portada y el arte de hero | ê¢Å¡â¢ê¯Â¸Â script (Codex image_gen) | `node ~/.claude/skills/capa-ARCKHê/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
 | 3 | Generar los 6 banners (live + grade êâ PT/EN/ES) | ê¢Å¡â¢ê¯Â¸Â script (Codex image_gen) | `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . ... [--estilo grade] [--lang en\|es]` |
 | 4 | Escribir la guêÂ­a en PT (25 tarjetas `data-conceito`, planes, 3 pasos, prompts, videos) | ê°Å¸Â§Â  sesiêÂ³n | `guia/index.html` |
 | 5 | Traducir a EN y ES | ê°Å¸Â¤â traductor central (Codex con suscripciêÂ³n) | `ARCKHê-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
 | 6 | Verificar: 25 conceptos en cada idioma, nada de fuentes externas, sin texto en PT sobrante | ê¢Å¡â¢ê¯Â¸Â script | `grep -c 'data-conceito' guia/index.html guia/en/index.html guia/es/index.html` |
 | 7 | Publicar (commit + push; GitHub Actions publica Pages) | ê°Å¸Â§Â  sesiêÂ³n | `git push` ê¢â â `.github/workflows/pages.yml` |
-| 8 | Comprobar que estêÂ© disponible (PT/EN/ES responden 200) y tomar capturas para mêÂ³vil y escritorio | ê¢Å¡â¢ê¯Â¸Â script | `curl -sI https://linnoff88-dev.github.io/ |
+| 8 | Comprobar que estêÂ© disponible (PT/EN/ES responden 200) y tomar capturas para mêÂ³vil y escritorio | ê¢Å¡â¢ê¯Â¸Â script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/ |
 | 9 | AêÂ±adir los enlaces de los videos cuando estêÂ©n disponibles | ê°Å¸Â§Â  sesiêÂ³n | reemplazar los marcadores `<!-- VIDEO-EXPLICA -->` y `<!-- VIDEO-RTEX -->` en los 3 idiomas |
 
 ## Licencia y aviso
