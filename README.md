@@ -1,6 +1,6 @@
 # Os 25 conceitos do Claude para quem não programa
 
-[![Os 25 conceitos do Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/)
+[![Os 25 conceitos do Claude](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -40,4 +40,4 @@ Fatos conferidos nas páginas oficiais (claude.com, code.claude.com, support.cla
 
 ## Licença e aviso
 
-Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos). Guia independente; não é material oficial da Anthropic.
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/index.html). Guia independente; não é material oficial da Anthropic.
