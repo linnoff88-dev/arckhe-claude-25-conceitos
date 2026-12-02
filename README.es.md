@@ -29,10 +29,10 @@ Datos verificados en las pêÂ¡ginas oficiales (claude.com, code.claude.com, 
 | # | Paso | QuiêÂ©n lo hace | Comando / dêÂ³nde |
 |---|---|---|---|
 | 1 | Recopilar y verificar los datos en las pêÂ¡ginas oficiales (quêÂ© estêÂ¡ confirmado, quêÂ© difiere o quêÂ© no se encontrêÂ³) | ê°Å¸Â§Â  sesiêÂ³n | `longrun/<data>-arckhe-claude-25-conceitos/FATOS.md` (en el proyecto wifi) |
-| 2 | Generar la portada y el arte de hero | ê¢Å¡â¢ê¯Â¸Â script (Codex image_gen) | `node ~/.claude/skills/capa-ARCKHê/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
+| 2 | Generar la portada y el arte de hero | ê¢Å¡â¢ê¯Â¸Â script (Codex image_gen) | `node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
 | 3 | Generar los 6 banners (live + grade êâ PT/EN/ES) | ê¢Å¡â¢ê¯Â¸Â script (Codex image_gen) | `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . ... [--estilo grade] [--lang en\|es]` |
 | 4 | Escribir la guêÂ­a en PT (25 tarjetas `data-conceito`, planes, 3 pasos, prompts, videos) | ê°Å¸Â§Â  sesiêÂ³n | `guia/index.html` |
-| 5 | Traducir a EN y ES | ê°Å¸Â¤â traductor central (Codex con suscripciêÂ³n) | `ARCKHê-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
+| 5 | Traducir a EN y ES | ê°Å¸Â¤â traductor central (Codex con suscripciêÂ³n) | `ARCKHÉ-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
 | 6 | Verificar: 25 conceptos en cada idioma, nada de fuentes externas, sin texto en PT sobrante | ê¢Å¡â¢ê¯Â¸Â script | `grep -c 'data-conceito' guia/index.html guia/en/index.html guia/es/index.html` |
 | 7 | Publicar (commit + push; GitHub Actions publica Pages) | ê°Å¸Â§Â  sesiêÂ³n | `git push` ê¢â â `.github/workflows/pages.yml` |
 | 8 | Comprobar que estêÂ© disponible (PT/EN/ES responden 200) y tomar capturas para mêÂ³vil y escritorio | ê¢Å¡â¢ê¯Â¸Â script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/ |
@@ -40,4 +40,4 @@ Datos verificados en las pêÂ¡ginas oficiales (claude.com, code.claude.com, 
 
 ## Licencia y aviso
 
-Contenido abierto y gratuito de [ARCKHê AI](https://ARCKHê AI). GuêÂ­a independiente; no es material oficial de Anthropic.
+Contenido abierto y gratuito de [ARCKHÉ AI](https://ARCKHÉ AI). GuêÂ­a independiente; no es material oficial de Anthropic.
