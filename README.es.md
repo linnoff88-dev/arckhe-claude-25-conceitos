@@ -40,4 +40,4 @@ Datos verificados en las pêÂ¡ginas oficiales (claude.com, code.claude.com, 
 
 ## Licencia y aviso
 
-Contenido abierto y gratuito de [ARCKHÉ AI](https://ARCKHÉ AI). GuêÂ­a independiente; no es material oficial de Anthropic.
+Contenido abierto y gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). GuêÂ­a independiente; no es material oficial de Anthropic.

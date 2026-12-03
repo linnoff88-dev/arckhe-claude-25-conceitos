@@ -40,4 +40,4 @@ Facts checked against official pages (claude.com, code.claude.com, support.claud
 
 ## License and notice
 
-Open, free content from [ARCKHÉ AI](https://ARCKHÉ AI). Independent guide; not official Anthropic material.
+Open, free content from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/). Independent guide; not official Anthropic material.
