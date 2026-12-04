@@ -1,6 +1,6 @@
 # Claudeâ€™s 25 Concepts for People Who Donâ€™t Code
 
-[![Claudeâ€™s 25 Concepts](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/
+[![Claudeâ€™s 25 Concepts](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/)](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/
 
 **ðŸ‡§ðŸ‡· [Português](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [Espaê±ol](README.es.md)**
 

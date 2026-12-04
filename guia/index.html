@@ -1,36 +1,35 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Os 25 conceitos do Claude ê¢â¬â para quem nêÂ£o programa</title>
-<meta name="description" content="Os 25 conceitos do Claude explicados em linguagem simples, em 5 partes: o cêÂ©rebro, onde usar, o que ele faz, o que ele sabe de vocêÂª e como deixêÂ¡-lo trabalhar sozinho. Com exemplos do dia a dia, tabela de planos e prompts prontos.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/" 
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/" 
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/" 
-<meta property="og:title" content="Os 25 conceitos do Claude ê¢â¬â para quem nêÂ£o programa">
+<title>Os 25 conceitos do Claude — para quem não programa</title>
+<meta name="description" content="Os 25 conceitos do Claude explicados em linguagem simples, em 5 partes: o cérebro, onde usar, o que ele faz, o que ele sabe de você e como deixá-lo trabalhar sozinho. Com exemplos do dia a dia, tabela de planos e prompts prontos.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/claude-25-conceitos/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/claude-25-conceitos/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/claude-25-conceitos/guia/es/">
+<meta property="og:title" content="Os 25 conceitos do Claude — para quem não programa">
 <meta property="og:description" content="O mapa do Claude em 5 partes, com exemplos do dia a dia e o plano de cada recurso.">
-<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/
+<meta property="og:image" content="https://inematds.github.io/claude-25-conceitos/guia/assets/banner.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
-    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#aa85b1}
-  body.light .btn{background:#6C67BD}
+  body.light pre .k{color:#f0c070}
+  body.light .btn{background:#FACC15}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
@@ -46,8 +45,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHÉ:hover{filter:brightness(1.15)}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -57,7 +56,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(250,204,21,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .brand,nav .links a.sec{white-space:nowrap}
   @media(max-width:1180px){nav .links a.sec{display:none}}
@@ -93,12 +92,12 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:#6C67BD;color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:#FACC15;color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:4px}
-  /* cartêÂµes de conceito */
+  /* cartões de conceito */
   .parte{background:var(--bg2)}
   .parte:nth-of-type(odd){background:var(--bg)}
   .conceito{display:flex;flex-direction:column;gap:.55em}
@@ -130,22 +129,22 @@
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="#top"><span class="emoji">ê°Å¸Â§Â­</span> Claude em 25 conceitos</a>
+  <a class="brand" href="#top"><span class="emoji">🧭</span> Claude em 25 conceitos</a>
   <span class="sep">|</span>
   <span class="clubpro">
-    <a class="ARCKHÉ" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a class="inema" href="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos" target="_blank" rel="noopener">ARCKHÉ AI.CLUB</a>
     <span class="sep">-</span>
-    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-ai/" target="_blank" rel="noopener">PRO</a>
+    <a class="pro" href="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos" target="_blank" rel="noopener">PRO</a>
   </span>
   <div class="links">
     <a class="sec" href="#partes">As 5 partes</a>
     <a class="sec" href="#planos">Planos</a>
-    <a class="sec" href="#comecar">Por onde comeêÂ§ar</a>
+    <a class="sec" href="#comecar">Por onde começar</a>
     <a class="sec" href="#prompts">Prompts</a>
-    <a class="sec" href="#videos">VêÂ­deos</a>
+    <a class="sec" href="#videos">Vídeos</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
-    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">ê°Å¸Åâ¢</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-claude-25-conceitos" target="_blank" rel="noopener">GitHub</a>
+    <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
+    <a class="btn" href="https://github.com/inematds/claude-25-conceitos" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -153,84 +152,84 @@
   <div class="glow"></div>
   <div class="wrap">
     <div>
-      <span class="chip">Guia aberto êÂ· atualizado em novembro de 2026</span>
-      <h1>Os 25 conceitos do <span class="amb">Claude</span> para quem nêÂ£o programa</h1>
-      <p class="lead">O mapa do Claude em 5 partes: o que cada recurso êÂ©, um exemplo do seu dia a dia e em que plano ele estêÂ¡.</p>
+      <span class="chip">Guia aberto · atualizado em novembro de 2026</span>
+      <h1>Os 25 conceitos do <span class="amb">Claude</span> para quem não programa</h1>
+      <p class="lead">O mapa do Claude em 5 partes: o que cada recurso é, um exemplo do seu dia a dia e em que plano ele está.</p>
       <div class="cta">
         <a class="btn" href="#partes">Ver os 25 conceitos</a>
-        <a class="btn ghost" href="#comecar">SêÂ³ 3 coisas para comeêÂ§ar</a>
+        <a class="btn ghost" href="#comecar">Só 3 coisas para começar</a>
       </div>
     </div>
-    <figure><img src="../capa/capa.png" alt="Banner: Os 25 conceitos do Claude, para quem nêÂ£o programa"></figure>
+    <figure><img src="assets/banner.jpg" alt="Banner: Os 25 conceitos do Claude, para quem não programa"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">Em resumo</span>
-  <p>Este guia explica, em portuguêÂªs simples, os 25 recursos do Claude (o assistente de IA da Anthropic) que mais aparecem na leva de novidades das êÂºltimas semanas. êâ° para quem usa o Claude no trabalho mas nêÂ£o programa: contador, dono de clêÂ­nica, lojista, professor. Cada conceito tem uma explicaêÂ§êÂ£o curta, um exemplo do dia a dia e o plano em que estêÂ¡ disponêÂ­vel. No fim, uma tabela de planos, trêÂªs passos para comeêÂ§ar e prompts prontos para copiar. Para ler nêÂ£o precisa instalar nada; alguns recursos pedem o plano Pro e o app de computador.</p>
+  <p>Este guia explica, em português simples, os 25 recursos do Claude (o assistente de IA da Anthropic) que mais aparecem na leva de novidades das últimas semanas. É para quem usa o Claude no trabalho mas não programa: contador, dono de clínica, lojista, professor. Cada conceito tem uma explicação curta, um exemplo do dia a dia e o plano em que está disponível. No fim, uma tabela de planos, três passos para começar e prompts prontos para copiar. Para ler não precisa instalar nada; alguns recursos pedem o plano Pro e o app de computador.</p>
 </div></section>
 
 <section id="oque"><div class="wrap">
-  <span class="chip">O que êÂ©</span>
-  <h2>Um mapa, nêÂ£o um manual</h2>
-  <p class="sub">O Claude ganhou muita coisa nova em pouco tempo. Em vez de correr atrêÂ¡s de cada anêÂºncio, entenda as 25 peêÂ§as e como elas se encaixam.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="As 5 partes do guia: o cêÂ©rebro, onde usar, o que ele faz, o que ele sabe de vocêÂª, trabalhar sozinho e por onde comeêÂ§ar" loading="lazy" style="width:100%;display:block"></figure>
+  <span class="chip">O que é</span>
+  <h2>Um mapa, não um manual</h2>
+  <p class="sub">O Claude ganhou muita coisa nova em pouco tempo. Em vez de correr atrás de cada anúncio, entenda as 25 peças e como elas se encaixam.</p>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As 5 partes do guia: o cérebro, onde usar, o que ele faz, o que ele sabe de você, trabalhar sozinho e por onde começar" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
-    <div class="card"><h3>ê°Å¸Â§Â  Sem jargêÂ£o</h3><p>Cada conceito em 1 ou 2 frases. Termo têÂ©cnico, quando aparece, vem explicado.</p></div>
-    <div class="card"><h3>ê°Å¸Â§Â¾ Exemplo de verdade</h3><p>Contador, clêÂ­nica, loja, professor: um caso concreto em cada cartêÂ£o, para vocêÂª enxergar o uso.</p></div>
-    <div class="card"><h3>ê°Å¸ÂÂ·ê¯Â¸Â Plano de cada recurso</h3><p>Free, Pro, Max, Ultra ou Team: vocêÂª sabe o que jêÂ¡ tem e o que exige upgrade, conferido nas pêÂ¡ginas oficiais em novembro de 2026.</p></div>
+    <div class="card"><h3>🧠 Sem jargão</h3><p>Cada conceito em 1 ou 2 frases. Termo técnico, quando aparece, vem explicado.</p></div>
+    <div class="card"><h3>🧾 Exemplo de verdade</h3><p>Contador, clínica, loja, professor: um caso concreto em cada cartão, para você enxergar o uso.</p></div>
+    <div class="card"><h3>🏷️ Plano de cada recurso</h3><p>Free, Pro, Max, Ultra ou Team: você sabe o que já tem e o que exige upgrade, conferido nas páginas oficiais em novembro de 2026.</p></div>
   </div>
 </div></section>
 
 <section id="partes"><div class="wrap">
   <span class="chip">As 5 partes</span>
-  <h2>Como o guia estêÂ¡ organizado</h2>
+  <h2>Como o guia está organizado</h2>
   <p class="sub">Leia na ordem ou pule para a parte que interessa. Cada parte responde uma pergunta.</p>
   <div class="flow">
-    <a href="#parte1">1 êÂ· O cêÂ©rebro</a><span class="arr">ê¢â â</span>
-    <a href="#parte2">2 êÂ· Onde usar</a><span class="arr">ê¢â â</span>
-    <a href="#parte3">3 êÂ· O que ele faz</a><span class="arr">ê¢â â</span>
-    <a href="#parte4">4 êÂ· O que ele sabe de vocêÂª</a><span class="arr">ê¢â â</span>
-    <a href="#parte5">5 êÂ· Trabalhar sozinho</a><span class="arr">ê¢â â</span>
-    <a href="#planos">Qual plano tem o quêÂª</a><span class="arr">ê¢â â</span>
-    <a href="#comecar">Por onde comeêÂ§ar</a>
+    <a href="#parte1">1 · O cérebro</a><span class="arr">→</span>
+    <a href="#parte2">2 · Onde usar</a><span class="arr">→</span>
+    <a href="#parte3">3 · O que ele faz</a><span class="arr">→</span>
+    <a href="#parte4">4 · O que ele sabe de você</a><span class="arr">→</span>
+    <a href="#parte5">5 · Trabalhar sozinho</a><span class="arr">→</span>
+    <a href="#planos">Qual plano tem o quê</a><span class="arr">→</span>
+    <a href="#comecar">Por onde começar</a>
   </div>
 </div></section>
 
 <!-- PARTE 1 -->
 <section id="parte1" class="parte"><div class="wrap">
-  <span class="chip">Parte 1 êÂ· conceitos 1 a 5</span>
-  <h2>O cêÂ©rebro: qual modelo, quanto ele aguenta, quanto ele pensa</h2>
-  <p class="sub">Antes de qualquer recurso, entenda o motor: os modelos, a medida (tokens), o esforêÂ§o e os limites do seu plano.</p>
+  <span class="chip">Parte 1 · conceitos 1 a 5</span>
+  <h2>O cérebro: qual modelo, quanto ele aguenta, quanto ele pensa</h2>
+  <p class="sub">Antes de qualquer recurso, entenda o motor: os modelos, a medida (tokens), o esforço e os limites do seu plano.</p>
   <div class="grid g3">
     <div class="card conceito" data-conceito="1">
       <div class="top"><span class="num">1</span><h3>Modelos: Haiku, Sonnet e Opus 5.5</h3></div>
-      <p>O Claude vem em tamanhos. Haiku êÂ© o rêÂ¡pido e barato, Sonnet êÂ© o do dia a dia, Opus êÂ© para trabalho grande e bagunêÂ§ado.</p>
-      <p class="dia"><b>No dia a dia:</b> a contadora usa o Sonnet para responder dêÂºvidas de clientes e troca para o Opus quando precisa revisar o fechamento do mêÂªs inteiro.</p>
+      <p>O Claude vem em tamanhos. Haiku é o rápido e barato, Sonnet é o do dia a dia, Opus é para trabalho grande e bagunçado.</p>
+      <p class="dia"><b>No dia a dia:</b> a contadora usa o Sonnet para responder dúvidas de clientes e troca para o Opus quando precisa revisar o fechamento do mês inteiro.</p>
       <p class="plano"><b>Plano</b> Free: Sonnet e Haiku. Opus a partir do Pro.</p>
     </div>
     <div class="card conceito" data-conceito="2">
       <div class="top"><span class="num">2</span><h3>Fable 5.1, o topo</h3></div>
-      <p>O modelo mais forte, para raciocêÂ­nio exigente e trabalho longo. Custa 2,5 vezes o Opus por uso, e a prêÂ³pria Anthropic diz que o Opus 5.5 chega ao nêÂ­vel do Fable na maior parte do trabalho.</p>
+      <p>O modelo mais forte, para raciocínio exigente e trabalho longo. Custa 2,5 vezes o Opus por uso, e a própria Anthropic diz que o Opus 5.5 chega ao nível do Fable na maior parte do trabalho.</p>
       <p class="dia"><b>No dia a dia:</b> o professor guarda o Fable para montar o plano de um semestre inteiro; para o resto da semana, o Opus resolve.</p>
-      <p class="plano"><b>Plano</b> Pro: sêÂ³ pagando uso extra, comprado êÂ  parte. Max e Ultra: atêÂ© metade do limite semanal. Team: sêÂ³ no assento Premium.</p>
+      <p class="plano"><b>Plano</b> Pro: só pagando uso extra, comprado à parte. Max e Ultra: até metade do limite semanal. Team: só no assento Premium.</p>
     </div>
     <div class="card conceito" data-conceito="3">
       <div class="top"><span class="num">3</span><h3>Tokens e janela de contexto</h3></div>
-      <p>Token êÂ© um pedaêÂ§o de palavra; êÂ© com ele que se mede custo e limite. A janela de contexto êÂ© quanto o Claude segura de uma vez: nos modelos atuais, atêÂ© 1 milhêÂ£o de tokens, centenas de milhares de palavras. Dica: o que vocêÂª carrega (arquivos, instruêÂ§êÂµes fixas) pesa mais que a pergunta.</p>
-      <p class="dia"><b>No dia a dia:</b> a clêÂ­nica anexa o manual de procedimentos inteiro e pergunta sêÂ³ o que mudou na esterilizaêÂ§êÂ£o. O manual ocupa quase toda a conta; a pergunta, quase nada.</p>
-      <p class="plano"><b>Plano</b> Todos. AtêÂ© 1 milhêÂ£o de tokens, varia por modelo.</p>
+      <p>Token é um pedaço de palavra; é com ele que se mede custo e limite. A janela de contexto é quanto o Claude segura de uma vez: nos modelos atuais, até 1 milhão de tokens, centenas de milhares de palavras. Dica: o que você carrega (arquivos, instruções fixas) pesa mais que a pergunta.</p>
+      <p class="dia"><b>No dia a dia:</b> a clínica anexa o manual de procedimentos inteiro e pergunta só o que mudou na esterilização. O manual ocupa quase toda a conta; a pergunta, quase nada.</p>
+      <p class="plano"><b>Plano</b> Todos. Até 1 milhão de tokens, varia por modelo.</p>
     </div>
     <div class="card conceito" data-conceito="4">
-      <div class="top"><span class="num">4</span><h3>NêÂ­vel de esforêÂ§o</h3></div>
-      <p>Quanto o Claude pensa antes de responder: baixo (low), mêÂ©dio (medium), alto (high), extra-alto (xhigh) e mêÂ¡ximo (max). Nos modelos 5.5 o padrêÂ£o êÂ© mêÂ©dio; no Fable, alto. O mêÂ¡ximo, segundo a prêÂ³pria documentaêÂ§êÂ£o, tende a pensar demais: teste antes de usar sempre. No Claude Code, troque com <code>/effort</code>.</p>
-      <p class="dia"><b>No dia a dia:</b> no Claude Code, o lojista deixa esforêÂ§o baixo para renomear as fotos dos produtos e sobe para alto quando pede a anêÂ¡lise das vendas do trimestre.</p>
+      <div class="top"><span class="num">4</span><h3>Nível de esforço</h3></div>
+      <p>Quanto o Claude pensa antes de responder: baixo (low), médio (medium), alto (high), extra-alto (xhigh) e máximo (max). Nos modelos 5.5 o padrão é médio; no Fable, alto. O máximo, segundo a própria documentação, tende a pensar demais: teste antes de usar sempre. No Claude Code, troque com <code>/effort</code>.</p>
+      <p class="dia"><b>No dia a dia:</b> no Claude Code, o lojista deixa esforço baixo para renomear as fotos dos produtos e sobe para alto quando pede a análise das vendas do trimestre.</p>
       <p class="plano"><b>Plano</b> Ajuste com <code>/effort</code> no Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="5">
       <div class="top"><span class="num">5</span><h3>Limites de uso e planos</h3></div>
-      <p>Quase todo plano tem dois relêÂ³gios: um de 5 horas e um semanal. Eles valem juntos e sêÂ£o compartilhados entre web, computador, celular e Claude Code. No Ultra, conta verificada sêÂ³ tem o semanal. Veja o seu em Settings &gt; Usage (ou <code>/usage</code> no Claude Code).</p>
-      <p class="dia"><b>No dia a dia:</b> o professor que corrige provas no celular de manhêÂ£ e prepara aula no computador êÂ  tarde gasta do mesmo saldo.</p>
+      <p>Quase todo plano tem dois relógios: um de 5 horas e um semanal. Eles valem juntos e são compartilhados entre web, computador, celular e Claude Code. No Ultra, conta verificada só tem o semanal. Veja o seu em Settings &gt; Usage (ou <code>/usage</code> no Claude Code).</p>
+      <p class="dia"><b>No dia a dia:</b> o professor que corrige provas no celular de manhã e prepara aula no computador à tarde gasta do mesmo saldo.</p>
       <p class="plano"><b>Plano</b> Veja a <a href="#planos">tabela de planos</a>.</p>
     </div>
   </div>
@@ -238,122 +237,122 @@
 
 <!-- PARTE 2 -->
 <section id="parte2" class="parte"><div class="wrap">
-  <span class="chip">Parte 2 êÂ· conceitos 6 a 11</span>
+  <span class="chip">Parte 2 · conceitos 6 a 11</span>
   <h2>Onde usar: chat, Code, Cowork e o novo Duet</h2>
   <p class="sub">O mesmo Claude aparece em lugares diferentes. Saber qual porta abrir economiza tempo e limite.</p>
   <div class="grid g3">
     <div class="card conceito" data-conceito="6">
       <div class="top"><span class="num">6</span><h3>Chat</h3></div>
-      <p>O Claude clêÂ¡ssico: vocêÂª pergunta, ele responde. Desde setembro ele tambêÂ©m cria documentos, apresentaêÂ§êÂµes e designs dentro da prêÂ³pria conversa.</p>
-      <p class="dia"><b>No dia a dia:</b> a dona da loja pede ê¢â¬Åmonta 6 slides sobre a promoêÂ§êÂ£o de Natalê¢â¬Â e recebe a apresentaêÂ§êÂ£o ali mesmo.</p>
+      <p>O Claude clássico: você pergunta, ele responde. Desde setembro ele também cria documentos, apresentações e designs dentro da própria conversa.</p>
+      <p class="dia"><b>No dia a dia:</b> a dona da loja pede “monta 6 slides sobre a promoção de Natal” e recebe a apresentação ali mesmo.</p>
       <p class="plano"><b>Plano</b> Todos, inclusive o Free.</p>
     </div>
     <div class="card conceito" data-conceito="7">
       <div class="top"><span class="num">7</span><h3>Claude Code</h3></div>
-      <p>A aba Code do app de computador. Ele trabalha dentro de uma pasta sua: lêÂª, cria e edita arquivos e roda comandos. O nome assusta, mas nêÂ£o êÂ© sêÂ³ para programador.</p>
+      <p>A aba Code do app de computador. Ele trabalha dentro de uma pasta sua: lê, cria e edita arquivos e roda comandos. O nome assusta, mas não é só para programador.</p>
       <p class="dia"><b>No dia a dia:</b> o contador aponta a pasta com 300 notas fiscais em PDF e pede uma planilha com fornecedor, data e valor.</p>
-      <p class="plano"><b>Plano</b> Pro em diante. O Free nêÂ£o tem.</p>
+      <p class="plano"><b>Plano</b> Pro em diante. O Free não tem.</p>
     </div>
     <div class="card conceito" data-conceito="8">
       <div class="top"><span class="num">8</span><h3>Cowork</h3></div>
-      <p>O modo de entregar um trabalho de escritêÂ³rio inteiro e voltar para revisar. Desde 16/09/2026 ele estêÂ¡ junto do chat, no mesmo Claude, e segue trabalhando mesmo depois que vocêÂª fecha o notebook.</p>
-      <p class="dia"><b>No dia a dia:</b> o escritêÂ³rio pede para revisar uma pasta de 40 contratos de aluguel contra o seu checklist e marcar o que foge da regra.</p>
-      <p class="plano"><b>Plano</b> Liberado primeiro em Pro, Max e Ultra; Team e Free vêÂªm em seguida, aos poucos.</p>
+      <p>O modo de entregar um trabalho de escritório inteiro e voltar para revisar. Desde 16/09/2026 ele está junto do chat, no mesmo Claude, e segue trabalhando mesmo depois que você fecha o notebook.</p>
+      <p class="dia"><b>No dia a dia:</b> o escritório pede para revisar uma pasta de 40 contratos de aluguel contra o seu checklist e marcar o que foge da regra.</p>
+      <p class="plano"><b>Plano</b> Liberado primeiro em Pro, Max e Ultra; Team e Free vêm em seguida, aos poucos.</p>
     </div>
     <div class="card conceito" data-conceito="9">
-      <div class="top"><span class="num">9</span><h3>SessêÂµes e split view</h3></div>
-      <p>Cada conversa da aba Code êÂ© uma sessêÂ£o, com histêÂ³rico prêÂ³prio. Abra vêÂ¡rias (Ctrl+N ou Cmd+N) e ponha duas lado a lado com Alt+clique (Option no Mac). O Remote Control liga a sessêÂ£o ao app do celular para vocêÂª acompanhar e continuar de lêÂ¡.</p>
-      <p class="dia"><b>No dia a dia:</b> numa sessêÂ£o o relatêÂ³rio do mêÂªs, na outra as respostas a clientes, as duas na mesma tela.</p>
+      <div class="top"><span class="num">9</span><h3>Sessões e split view</h3></div>
+      <p>Cada conversa da aba Code é uma sessão, com histórico próprio. Abra várias (Ctrl+N ou Cmd+N) e ponha duas lado a lado com Alt+clique (Option no Mac). O Remote Control liga a sessão ao app do celular para você acompanhar e continuar de lá.</p>
+      <p class="dia"><b>No dia a dia:</b> numa sessão o relatório do mês, na outra as respostas a clientes, as duas na mesma tela.</p>
       <p class="plano"><b>Plano</b> Junto com o Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="10">
       <div class="top"><span class="num">10</span><h3>Side chats</h3></div>
-      <p>Uma conversa paralela para tirar dêÂºvida sem atrapalhar a tarefa. Abra com Ctrl+; (Cmd+; no Mac) ou <code>/btw</code>. Ela vêÂª a conversa principal, mas nêÂ£o mexe nela. O app de computador nêÂ£o salva side chats.</p>
-      <p class="dia"><b>No dia a dia:</b> no meio de uma planilha grande, a contadora pergunta ê¢â¬Åo que êÂ© mesmo o CFOP 5.102?ê¢â¬Â sem desviar o trabalho.</p>
+      <p>Uma conversa paralela para tirar dúvida sem atrapalhar a tarefa. Abra com Ctrl+; (Cmd+; no Mac) ou <code>/btw</code>. Ela vê a conversa principal, mas não mexe nela. O app de computador não salva side chats.</p>
+      <p class="dia"><b>No dia a dia:</b> no meio de uma planilha grande, a contadora pergunta “o que é mesmo o CFOP 5.102?” sem desviar o trabalho.</p>
       <p class="plano"><b>Plano</b> Junto com o Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="11">
       <div class="top"><span class="num">11</span><h3>Claude Duet</h3></div>
-      <p>O novo agente que vocêÂª trata como uma pessoa, por texto ou voz. Toda manhêÂ£ olha e-mail e agenda, aponta o que precisa de atenêÂ§êÂ£o, rascunha respostas e acompanha conversas paradas. Pergunta antes de enviar, pagar, assinar ou apagar. Roda num computador prêÂ³prio na nuvem.</p>
-      <p class="dia"><b>No dia a dia:</b> lembra o lojista do fornecedor que nêÂ£o respondeu hêÂ¡ uma semana e deixa a cobranêÂ§a escrita para ele aprovar.</p>
-      <p class="plano"><b>Plano</b> Em teste: lista de espera, sêÂ³ nos EUA, Pro, Max e Ultra. Ainda nêÂ£o no Team.</p>
+      <p>O novo agente que você trata como uma pessoa, por texto ou voz. Toda manhã olha e-mail e agenda, aponta o que precisa de atenção, rascunha respostas e acompanha conversas paradas. Pergunta antes de enviar, pagar, assinar ou apagar. Roda num computador próprio na nuvem.</p>
+      <p class="dia"><b>No dia a dia:</b> lembra o lojista do fornecedor que não respondeu há uma semana e deixa a cobrança escrita para ele aprovar.</p>
+      <p class="plano"><b>Plano</b> Em teste: lista de espera, só nos EUA, Pro, Max e Ultra. Ainda não no Team.</p>
     </div>
   </div>
 </div></section>
 
 <!-- PARTE 3 -->
 <section id="parte3" class="parte"><div class="wrap">
-  <span class="chip">Parte 3 êÂ· conceitos 12 a 15</span>
-  <h2>O que ele faz: documentos, painêÂ©is e animaêÂ§êÂ£o</h2>
-  <p class="sub">O Claude nêÂ£o entrega sêÂ³ texto. Ele entrega a coisa pronta, ao lado da conversa.</p>
+  <span class="chip">Parte 3 · conceitos 12 a 15</span>
+  <h2>O que ele faz: documentos, painéis e animação</h2>
+  <p class="sub">O Claude não entrega só texto. Ele entrega a coisa pronta, ao lado da conversa.</p>
   <div class="grid g2">
     <div class="card conceito" data-conceito="12">
       <div class="top"><span class="num">12</span><h3>Artifacts</h3></div>
-      <p>O que o Claude cria e abre ao lado do chat: documento, apresentaêÂ§êÂ£o, design, painel ou uma pequena ferramenta. Nasce privado; vocêÂª decide se compartilha.</p>
-      <p class="dia"><b>No dia a dia:</b> o professor pede uma calculadora de mêÂ©dia da turma e manda o link para a coordenaêÂ§êÂ£o.</p>
+      <p>O que o Claude cria e abre ao lado do chat: documento, apresentação, design, painel ou uma pequena ferramenta. Nasce privado; você decide se compartilha.</p>
+      <p class="dia"><b>No dia a dia:</b> o professor pede uma calculadora de média da turma e manda o link para a coordenação.</p>
       <p class="plano"><b>Plano</b> Todos, inclusive o Free.</p>
     </div>
     <div class="card conceito" data-conceito="13">
       <div class="top"><span class="num">13</span><h3>Docs, Slides e Design</h3></div>
-      <p>Documentos, apresentaêÂ§êÂµes e peêÂ§as visuais feitos pelo Claude. SaêÂ­ram do beta em 08/10/2026 e estêÂ£o em todos os planos. O site separado claude.ai/design fica no ar atêÂ© 14/12/2026; depois, sêÂ³ leitura.</p>
-      <p class="dia"><b>No dia a dia:</b> a clêÂ­nica cria o folheto de cuidados pêÂ³s-consulta e a apresentaêÂ§êÂ£o para a equipe nova.</p>
+      <p>Documentos, apresentações e peças visuais feitos pelo Claude. Saíram do beta em 08/10/2026 e estão em todos os planos. O site separado claude.ai/design fica no ar até 14/12/2026; depois, só leitura.</p>
+      <p class="dia"><b>No dia a dia:</b> a clínica cria o folheto de cuidados pós-consulta e a apresentação para a equipe nova.</p>
       <p class="plano"><b>Plano</b> Todos, inclusive o Free.</p>
     </div>
     <div class="card conceito" data-conceito="14">
       <div class="top"><span class="num">14</span><h3>Dashboards</h3></div>
-      <p>VocêÂª pergunta em portuguêÂªs e o Claude monta um painel dos seus dados e mantêÂ©m atualizado. Liga nos bancos de dados de empresa, como BigQuery, Snowflake, Databricks e Redshift. Clique num nêÂºmero para ver a consulta por trêÂ¡s; cada grêÂ¡fico mostra quando foi atualizado.</p>
-      <p class="dia"><b>No dia a dia:</b> o gerente de uma rede de lojas, com as vendas num desses bancos, vêÂª o resultado da semana por loja sem montar planilha.</p>
-      <p class="plano"><b>Plano</b> Beta, sêÂ³ nos planos pagos.</p>
+      <p>Você pergunta em português e o Claude monta um painel dos seus dados e mantém atualizado. Liga nos bancos de dados de empresa, como BigQuery, Snowflake, Databricks e Redshift. Clique num número para ver a consulta por trás; cada gráfico mostra quando foi atualizado.</p>
+      <p class="dia"><b>No dia a dia:</b> o gerente de uma rede de lojas, com as vendas num desses bancos, vê o resultado da semana por loja sem montar planilha.</p>
+      <p class="plano"><b>Plano</b> Beta, só nos planos pagos.</p>
     </div>
     <div class="card conceito" data-conceito="15">
       <div class="top"><span class="num">15</span><h3>Motion</h3></div>
-      <p>Transforma uma ideia num explicativo animado que toca como vêÂ­deo e baixa em MP4. êâ° feito com cêÂ³digo, sem gerador de vêÂ­deo e sem pessoas criadas por IA.</p>
-      <p class="dia"><b>No dia a dia:</b> a escola faz uma animaêÂ§êÂ£o de 30 segundos explicando o passo a passo da matrêÂ­cula.</p>
-      <p class="plano"><b>Plano</b> Beta, sêÂ³ em Team e Enterprise.</p>
+      <p>Transforma uma ideia num explicativo animado que toca como vídeo e baixa em MP4. É feito com código, sem gerador de vídeo e sem pessoas criadas por IA.</p>
+      <p class="dia"><b>No dia a dia:</b> a escola faz uma animação de 30 segundos explicando o passo a passo da matrícula.</p>
+      <p class="plano"><b>Plano</b> Beta, só em Team e Enterprise.</p>
     </div>
   </div>
 </div></section>
 
 <!-- PARTE 4 -->
 <section id="parte4" class="parte"><div class="wrap">
-  <span class="chip">Parte 4 êÂ· conceitos 16 a 21</span>
-  <h2>O que ele sabe de vocêÂª: memêÂ³ria, instruêÂ§êÂµes e extensêÂµes</h2>
-  <p class="sub">Toda conversa comeêÂ§a do zero. Estas seis peêÂ§as levam adiante quem vocêÂª êÂ©, como vocêÂª trabalha e quais ferramentas vocêÂª usa.</p>
+  <span class="chip">Parte 4 · conceitos 16 a 21</span>
+  <h2>O que ele sabe de você: memória, instruções e extensões</h2>
+  <p class="sub">Toda conversa começa do zero. Estas seis peças levam adiante quem você é, como você trabalha e quais ferramentas você usa.</p>
   <div class="grid g3">
     <div class="card conceito" data-conceito="16">
-      <div class="top"><span class="num">16</span><h3>MemêÂ³ria</h3></div>
-      <p>A memêÂ³ria leva para as prêÂ³ximas conversas o que importa. No Claude Code existe tambêÂ©m a memêÂ³ria automêÂ¡tica: notas que o Claude escreve a partir das suas correêÂ§êÂµes e preferêÂªncias.</p>
-      <p class="dia"><b>No dia a dia:</b> o Claude lembra que a contadora sêÂ³ atende MEI e Simples Nacional e nêÂ£o pergunta de novo.</p>
+      <div class="top"><span class="num">16</span><h3>Memória</h3></div>
+      <p>A memória leva para as próximas conversas o que importa. No Claude Code existe também a memória automática: notas que o Claude escreve a partir das suas correções e preferências.</p>
+      <p class="dia"><b>No dia a dia:</b> o Claude lembra que a contadora só atende MEI e Simples Nacional e não pergunta de novo.</p>
       <p class="plano"><b>Plano</b> Todos, inclusive o Free.</p>
     </div>
     <div class="card conceito" data-conceito="17">
       <div class="top"><span class="num">17</span><h3>CLAUDE.md</h3></div>
-      <p>Um arquivo de instruêÂ§êÂµes que vocêÂª escreve e o Claude lêÂª no inêÂ­cio de cada sessêÂ£o. MemêÂ³ria êÂ© o que o Claude anota; o CLAUDE.md êÂ© o que vocêÂª anota. Mantenha curto: tudo ali êÂ© carregado sempre.</p>
-      <p class="dia"><b>No dia a dia:</b> ê¢â¬ÅResponda em portuguêÂªs simples. Nossos clientes sêÂ£o clêÂ­nicas pequenas. Nunca envie nada sem eu aprovar.ê¢â¬Â <a href="#prompts">Veja um modelo pronto</a>.</p>
+      <p>Um arquivo de instruções que você escreve e o Claude lê no início de cada sessão. Memória é o que o Claude anota; o CLAUDE.md é o que você anota. Mantenha curto: tudo ali é carregado sempre.</p>
+      <p class="dia"><b>No dia a dia:</b> “Responda em português simples. Nossos clientes são clínicas pequenas. Nunca envie nada sem eu aprovar.” <a href="#prompts">Veja um modelo pronto</a>.</p>
       <p class="plano"><b>Plano</b> Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="18">
       <div class="top"><span class="num">18</span><h3>Skills</h3></div>
-      <p>Um arquivo (SKILL.md) com o jeito certo de fazer uma tarefa. O Claude usa quando ela êÂ© relevante, ou vocêÂª chama com <code>/nome</code>. AtêÂ© ser usada, sêÂ³ o nome e a descriêÂ§êÂ£o ocupam espaêÂ§o.</p>
-      <p class="dia"><b>No dia a dia:</b> a loja cria a skill <code>/orcamento</code>, que sempre monta o orêÂ§amento no modelo da casa, com prazo e forma de pagamento.</p>
+      <p>Um arquivo (SKILL.md) com o jeito certo de fazer uma tarefa. O Claude usa quando ela é relevante, ou você chama com <code>/nome</code>. Até ser usada, só o nome e a descrição ocupam espaço.</p>
+      <p class="dia"><b>No dia a dia:</b> a loja cria a skill <code>/orcamento</code>, que sempre monta o orçamento no modelo da casa, com prazo e forma de pagamento.</p>
       <p class="plano"><b>Plano</b> Todos, inclusive o Free.</p>
     </div>
     <div class="card conceito" data-conceito="19">
       <div class="top"><span class="num">19</span><h3>Conectores</h3></div>
-      <p>Ligam o Claude aos apps que vocêÂª jêÂ¡ usa, para ele ler e agir neles. Muitos usam o MCP (Model Context Protocol), um padrêÂ£o aberto para essa ligaêÂ§êÂ£o.</p>
-      <p class="dia"><b>No dia a dia:</b> com a agenda conectada, a clêÂ­nica pede ê¢â¬Åquais horêÂ¡rios livres tenho na quinta?ê¢â¬Â e o Claude responde olhando a agenda de verdade.</p>
+      <p>Ligam o Claude aos apps que você já usa, para ele ler e agir neles. Muitos usam o MCP (Model Context Protocol), um padrão aberto para essa ligação.</p>
+      <p class="dia"><b>No dia a dia:</b> com a agenda conectada, a clínica pede “quais horários livres tenho na quinta?” e o Claude responde olhando a agenda de verdade.</p>
       <p class="plano"><b>Plano</b> Todos, inclusive o Free.</p>
     </div>
     <div class="card conceito" data-conceito="20">
       <div class="top"><span class="num">20</span><h3>Plugins</h3></div>
-      <p>Um pacote que instala de uma vez skills, agentes, regras automêÂ¡ticas (hooks) e conectores MCP. HêÂ¡ um marketplace oficial para achar plugins prontos.</p>
-      <p class="dia"><b>No dia a dia:</b> o escritêÂ³rio instala um pacote pronto para a êÂ¡rea de vendas em vez de configurar peêÂ§a por peêÂ§a.</p>
+      <p>Um pacote que instala de uma vez skills, agentes, regras automáticas (hooks) e conectores MCP. Há um marketplace oficial para achar plugins prontos.</p>
+      <p class="dia"><b>No dia a dia:</b> o escritório instala um pacote pronto para a área de vendas em vez de configurar peça por peça.</p>
       <p class="plano"><b>Plano</b> Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="21">
       <div class="top"><span class="num">21</span><h3>Mods</h3></div>
-      <p>Um tipo de plugin que muda como o Claude Code aparece e se comporta: painêÂ©is ao lado da conversa, uma faixa acima do campo de texto, comandos novos. NêÂ£o precisa programar: descreva o que quer e o Claude escreve. Mods nêÂ£o rodam isolados, entêÂ£o confira antes de instalar um de terceiros.</p>
-      <p class="dia"><b>No dia a dia:</b> ê¢â¬ÅfaêÂ§a um mod que mostre acima do prompt quantas tarefas faltam hojeê¢â¬Â.</p>
+      <p>Um tipo de plugin que muda como o Claude Code aparece e se comporta: painéis ao lado da conversa, uma faixa acima do campo de texto, comandos novos. Não precisa programar: descreva o que quer e o Claude escreve. Mods não rodam isolados, então confira antes de instalar um de terceiros.</p>
+      <p class="dia"><b>No dia a dia:</b> “faça um mod que mostre acima do prompt quantas tarefas faltam hoje”.</p>
       <p class="plano"><b>Plano</b> Claude Code (Pro em diante).</p>
     </div>
   </div>
@@ -361,139 +360,139 @@
 
 <!-- PARTE 5 -->
 <section id="parte5" class="parte"><div class="wrap">
-  <span class="chip">Parte 5 êÂ· conceitos 22 a 25 + bêÂ´nus</span>
-  <h2>Trabalhar sozinho: permissêÂ£o, ajudantes e linha de chegada</h2>
-  <p class="sub">Aqui o Claude deixa de ser uma conversa e vira um colega que executa. VocêÂª decide quanto ele pode fazer sem perguntar.</p>
+  <span class="chip">Parte 5 · conceitos 22 a 25 + bônus</span>
+  <h2>Trabalhar sozinho: permissão, ajudantes e linha de chegada</h2>
+  <p class="sub">Aqui o Claude deixa de ser uma conversa e vira um colega que executa. Você decide quanto ele pode fazer sem perguntar.</p>
   <div class="grid g3">
     <div class="card conceito" data-conceito="22">
-      <div class="top"><span class="num">22</span><h3>Modos de permissêÂ£o</h3></div>
-      <p>Quanto o Claude pode agir sem pedir licenêÂ§a: Manual, Aceitar ediêÂ§êÂµes, Plano, Auto e Bypass. Shift+Tab (a tecla de maiêÂºsculas + Tab) alterna. No Auto, um verificador confere cada aêÂ§êÂ£o antes de rodar; na versêÂ£o atual do Claude Code ele jêÂ¡ êÂ© o modo inicial. Com receio? Comece no modo Plano.</p>
-      <p class="dia"><b>No dia a dia:</b> no modo Plano, o Claude mostra êÂ  contadora o que vai fazer com as 300 notas antes de mexer em qualquer arquivo.</p>
+      <div class="top"><span class="num">22</span><h3>Modos de permissão</h3></div>
+      <p>Quanto o Claude pode agir sem pedir licença: Manual, Aceitar edições, Plano, Auto e Bypass. Shift+Tab (a tecla de maiúsculas + Tab) alterna. No Auto, um verificador confere cada ação antes de rodar; na versão atual do Claude Code ele já é o modo inicial. Com receio? Comece no modo Plano.</p>
+      <p class="dia"><b>No dia a dia:</b> no modo Plano, o Claude mostra à contadora o que vai fazer com as 300 notas antes de mexer em qualquer arquivo.</p>
       <p class="plano"><b>Plano</b> Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="23">
       <div class="top"><span class="num">23</span><h3>Subagentes</h3></div>
-      <p>Ajudantes com memêÂ³ria de trabalho prêÂ³pria. Fazem uma parte da tarefa e devolvem sêÂ³ o resumo, o que mantêÂ©m a conversa principal limpa. Gastam do mesmo limite que vocêÂª.</p>
-      <p class="dia"><b>No dia a dia:</b> um subagente lêÂª 50 currêÂ­culos e devolve os 5 mais aderentes êÂ  vaga, com o motivo de cada um.</p>
+      <p>Ajudantes com memória de trabalho própria. Fazem uma parte da tarefa e devolvem só o resumo, o que mantém a conversa principal limpa. Gastam do mesmo limite que você.</p>
+      <p class="dia"><b>No dia a dia:</b> um subagente lê 50 currículos e devolve os 5 mais aderentes à vaga, com o motivo de cada um.</p>
       <p class="plano"><b>Plano</b> Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito" data-conceito="24">
       <div class="top"><span class="num">24</span><h3>Projects</h3></div>
-      <p>No app, um Projeto êÂ© uma pasta de conversas com arquivos e instruêÂ§êÂµes fixas. No Claude Code, Projects êÂ© outra coisa: uma conversa contêÂ­nua que abre uma linha de trabalho por tarefa, em geral na nuvem, e segue com o computador desligado. Esse gasta limite mais rêÂ¡pido.</p>
-      <p class="dia"><b>No dia a dia:</b> o Projeto ê¢â¬ÅClêÂ­nicaê¢â¬Â guarda a tabela de preêÂ§os e o tom das mensagens; toda conversa ali jêÂ¡ comeêÂ§a sabendo disso.</p>
-      <p class="plano"><b>Plano</b> No app: Free atêÂ© 5, ilimitado a partir do Pro. No Claude Code: beta em Pro, Max e Ultra, liberando aos poucos.</p>
+      <p>No app, um Projeto é uma pasta de conversas com arquivos e instruções fixas. No Claude Code, Projects é outra coisa: uma conversa contínua que abre uma linha de trabalho por tarefa, em geral na nuvem, e segue com o computador desligado. Esse gasta limite mais rápido.</p>
+      <p class="dia"><b>No dia a dia:</b> o Projeto “Clínica” guarda a tabela de preços e o tom das mensagens; toda conversa ali já começa sabendo disso.</p>
+      <p class="plano"><b>Plano</b> No app: Free até 5, ilimitado a partir do Pro. No Claude Code: beta em Pro, Max e Ultra, liberando aos poucos.</p>
     </div>
     <div class="card conceito" data-conceito="25">
       <div class="top"><span class="num">25</span><h3>/goal</h3></div>
-      <p>VocêÂª dêÂ¡ uma linha de chegada clara e verificêÂ¡vel, e o Claude trabalha atêÂ© cruzêÂ¡-la. Depois de cada etapa, um modelo confere se a condiêÂ§êÂ£o foi cumprida; se nêÂ£o, ele continua sozinho. Para quando cumpre, quando julga impossêÂ­vel ou num erro que vocêÂª precisa resolver.</p>
-      <p class="dia"><b>No dia a dia:</b> ê¢â¬Å/goal todas as 300 notas estêÂ£o na planilha e a soma bate com o extrato do mêÂªsê¢â¬Â. <a href="#prompts">Mais exemplos</a>.</p>
+      <p>Você dá uma linha de chegada clara e verificável, e o Claude trabalha até cruzá-la. Depois de cada etapa, um modelo confere se a condição foi cumprida; se não, ele continua sozinho. Para quando cumpre, quando julga impossível ou num erro que você precisa resolver.</p>
+      <p class="dia"><b>No dia a dia:</b> “/goal todas as 300 notas estão na planilha e a soma bate com o extrato do mês”. <a href="#prompts">Mais exemplos</a>.</p>
       <p class="plano"><b>Plano</b> Claude Code (Pro em diante).</p>
     </div>
     <div class="card conceito bonus">
-      <div class="top"><span class="num">+</span><h3>BêÂ´nus: tarefas agendadas</h3></div>
-      <p>Tarefas que rodam sozinhas em horêÂ¡rio marcado. No app de computador, rodam na sua mêÂ¡quina. Na nuvem (as antigas ê¢â¬Åroutinesê¢â¬Â, agora ê¢â¬Åscheduled tasksê¢â¬Â), disparam por horêÂ¡rio, por evento do GitHub ou por chamada; comece com <code>/schedule</code>.</p>
-      <p class="dia"><b>No dia a dia:</b> toda segunda êÂ s 8h, o resumo das vendas da semana anterior pronto para a reuniêÂ£o.</p>
+      <div class="top"><span class="num">+</span><h3>Bônus: tarefas agendadas</h3></div>
+      <p>Tarefas que rodam sozinhas em horário marcado. No app de computador, rodam na sua máquina. Na nuvem (as antigas “routines”, agora “scheduled tasks”), disparam por horário, por evento do GitHub ou por chamada; comece com <code>/schedule</code>.</p>
+      <p class="dia"><b>No dia a dia:</b> toda segunda às 8h, o resumo das vendas da semana anterior pronto para a reunião.</p>
       <p class="plano"><b>Plano</b> A partir do Pro. Na nuvem, ainda em teste (Pro, Max, Ultra, Team e Enterprise).</p>
     </div>
   </div>
 </div></section>
 
 <section id="planos"><div class="wrap">
-  <span class="chip">Qual plano tem o quêÂª</span>
+  <span class="chip">Qual plano tem o quê</span>
   <h2>Os planos, lado a lado</h2>
-  <p class="sub">PreêÂ§os e recursos conferidos em claude.com/pricing em novembro de 2026. Muda rêÂ¡pido: confira lêÂ¡ antes de assinar.</p>
-  <p class="arraste">Arraste a tabela para o lado ê¢â â</p>
+  <p class="sub">Preços e recursos conferidos em claude.com/pricing em novembro de 2026. Muda rápido: confira lá antes de assinar.</p>
+  <p class="arraste">Arraste a tabela para o lado →</p>
   <div class="tbl"><table>
-    <thead><tr><th>Plano</th><th>PreêÂ§o</th><th>Limites</th><th>O que tem</th></tr></thead>
+    <thead><tr><th>Plano</th><th>Preço</th><th>Limites</th><th>O que tem</th></tr></thead>
     <tbody>
-      <tr><td>Free</td><td>US$ 0</td><td>Limitado (5 horas e semanal)</td><td>Sonnet e Haiku, chat, busca na web, memêÂ³ria, conectores, Artifacts, Docs/Slides/Design, Skills, atêÂ© 5 Projetos. Cowork vem depois dos planos pagos, aos poucos. Sem Opus, sem Fable, sem Claude Code, sem agendar tarefas.</td></tr>
-      <tr><td>Pro</td><td>US$ 20/mêÂªs (US$ 17/mêÂªs no anual)</td><td>Base: pelo menos 5 vezes o Free por sessêÂ£o de 5 horas</td><td>Tudo do Free + Opus, Cowork (junto do chat), Claude Code, Claude no Chrome, tarefas agendadas, Dashboards (beta), Projetos ilimitados, Research (pesquisa aprofundada). Fable sêÂ³ pagando uso extra.</td></tr>
-      <tr><td>Max</td><td>US$ 100/mêÂªs</td><td>5 vezes o Pro</td><td>Tudo do Pro + Fable atêÂ© metade do limite semanal, acesso prioritêÂ¡rio, US$ 100/mêÂªs de crêÂ©ditos de API.</td></tr>
-      <tr><td>Ultra</td><td>US$ 200/mêÂªs</td><td>10 vezes o Pro no semanal; sem limite de 5 horas para conta verificada</td><td>Tudo do Pro + Fable atêÂ© metade do limite semanal, US$ 200/mêÂªs de crêÂ©ditos de API. êâ° o antigo ê¢â¬ÅMax 20xê¢â¬Â.</td></tr>
-      <tr><td>Team</td><td>Standard US$ 20/assento/mêÂªs no anual (US$ 25 mensal); Premium US$ 100 (US$ 125 mensal)</td><td>Premium = 5 vezes o Standard</td><td>De 2 a 150 pessoas. Claude Code, Cowork, Docs/Slides/Design, Motion e Dashboards (beta), login êÂºnico (SSO). Fable sêÂ³ no Premium. AtêÂ© US$ 500/mêÂªs de crêÂ©ditos de API em conjunto.</td></tr>
+      <tr><td>Free</td><td>US$ 0</td><td>Limitado (5 horas e semanal)</td><td>Sonnet e Haiku, chat, busca na web, memória, conectores, Artifacts, Docs/Slides/Design, Skills, até 5 Projetos. Cowork vem depois dos planos pagos, aos poucos. Sem Opus, sem Fable, sem Claude Code, sem agendar tarefas.</td></tr>
+      <tr><td>Pro</td><td>US$ 20/mês (US$ 17/mês no anual)</td><td>Base: pelo menos 5 vezes o Free por sessão de 5 horas</td><td>Tudo do Free + Opus, Cowork (junto do chat), Claude Code, Claude no Chrome, tarefas agendadas, Dashboards (beta), Projetos ilimitados, Research (pesquisa aprofundada). Fable só pagando uso extra.</td></tr>
+      <tr><td>Max</td><td>US$ 100/mês</td><td>5 vezes o Pro</td><td>Tudo do Pro + Fable até metade do limite semanal, acesso prioritário, US$ 100/mês de créditos de API.</td></tr>
+      <tr><td>Ultra</td><td>US$ 200/mês</td><td>10 vezes o Pro no semanal; sem limite de 5 horas para conta verificada</td><td>Tudo do Pro + Fable até metade do limite semanal, US$ 200/mês de créditos de API. É o antigo “Max 20x”.</td></tr>
+      <tr><td>Team</td><td>Standard US$ 20/assento/mês no anual (US$ 25 mensal); Premium US$ 100 (US$ 125 mensal)</td><td>Premium = 5 vezes o Standard</td><td>De 2 a 150 pessoas. Claude Code, Cowork, Docs/Slides/Design, Motion e Dashboards (beta), login único (SSO). Fable só no Premium. Até US$ 500/mês de créditos de API em conjunto.</td></tr>
     </tbody>
   </table></div>
-  <p class="nota">CrêÂ©ditos de API (Max, Ultra e Team) sêÂ£o outra coisa: servem para quem constrêÂ³i sistemas prêÂ³prios na Claude Platform; nêÂ£o pagam uso nos apps nem no Claude Code. Os limites de 5 horas e semanal sêÂ£o compartilhados entre web, computador, celular e Claude Code.</p>
+  <p class="nota">Créditos de API (Max, Ultra e Team) são outra coisa: servem para quem constrói sistemas próprios na Claude Platform; não pagam uso nos apps nem no Claude Code. Os limites de 5 horas e semanal são compartilhados entre web, computador, celular e Claude Code.</p>
 </div></section>
 
 <section id="comecar"><div class="wrap">
-  <span class="chip">Por onde comeêÂ§ar</span>
-  <h2>SêÂ³ 3 coisas</h2>
-  <p class="sub">NêÂ£o precisa usar os 25 amanhêÂ£. Estas trêÂªs jêÂ¡ mudam o seu dia.</p>
-  <p class="nota" style="margin:-1em 0 2em"><b>Antes de tudo:</b> os trêÂªs passos usam o Claude Code, que pede o plano Pro e o app do Claude no computador (aba Code, com uma pasta sua aberta). Ao mexer em arquivos de clientes, troque antes para o modo Plano (Shift+Tab): o Claude mostra o que vai fazer antes de agir. SêÂ³ usa o navegador? Comece pelo passo 1 com as instruêÂ§êÂµes de um Projeto: abra um Projeto, cole o mesmo texto nas instruêÂ§êÂµes e toda conversa ali jêÂ¡ comeêÂ§a sabendo disso.</p>
+  <span class="chip">Por onde começar</span>
+  <h2>Só 3 coisas</h2>
+  <p class="sub">Não precisa usar os 25 amanhã. Estas três já mudam o seu dia.</p>
+  <p class="nota" style="margin:-1em 0 2em"><b>Antes de tudo:</b> os três passos usam o Claude Code, que pede o plano Pro e o app do Claude no computador (aba Code, com uma pasta sua aberta). Ao mexer em arquivos de clientes, troque antes para o modo Plano (Shift+Tab): o Claude mostra o que vai fazer antes de agir. Só usa o navegador? Comece pelo passo 1 com as instruções de um Projeto: abra um Projeto, cole o mesmo texto nas instruções e toda conversa ali já começa sabendo disso.</p>
   <div class="step"><div class="b">1</div><div>
     <h3>Um CLAUDE.md curto</h3>
-    <p>Dez linhas sobre vocêÂª, seu trabalho e as regras que o Claude nunca pode quebrar. Curto, porque ele êÂ© lido em toda sessêÂ£o. Use o <a href="#p-claudemd">modelo pronto</a>.</p>
+    <p>Dez linhas sobre você, seu trabalho e as regras que o Claude nunca pode quebrar. Curto, porque ele é lido em toda sessão. Use o <a href="#p-claudemd">modelo pronto</a>.</p>
   </div></div>
   <div class="step"><div class="b">2</div><div>
-    <h3>Uma skill para o pedido que vocêÂª mais repete</h3>
-    <p>Aquele pedido que vocêÂª digita toda semana (orêÂ§amento, resposta a paciente, relatêÂ³rio) vira um <code>/comando</code>. Use o <a href="#p-skill">prompt de skill</a>.</p>
+    <h3>Uma skill para o pedido que você mais repete</h3>
+    <p>Aquele pedido que você digita toda semana (orçamento, resposta a paciente, relatório) vira um <code>/comando</code>. Use o <a href="#p-skill">prompt de skill</a>.</p>
   </div></div>
   <div class="step"><div class="b">3</div><div>
-    <h3>A prêÂ³xima tarefa grande com /goal</h3>
-    <p>Escolha uma tarefa grande e escreva a linha de chegada de um jeito que dêÂª para conferir: contagem, soma, arquivo que precisa existir. Veja os <a href="#p-goal">exemplos</a>.</p>
+    <h3>A próxima tarefa grande com /goal</h3>
+    <p>Escolha uma tarefa grande e escreva a linha de chegada de um jeito que dê para conferir: contagem, soma, arquivo que precisa existir. Veja os <a href="#p-goal">exemplos</a>.</p>
   </div></div>
 </div></section>
 
 <section id="prompts"><div class="wrap">
   <span class="chip">Prompts prontos</span>
-  <h2>Copie, troque o que estêÂ¡ entre colchetes e use</h2>
-  <p class="sub">TrêÂªs modelos para os trêÂªs primeiros passos.</p>
+  <h2>Copie, troque o que está entre colchetes e use</h2>
+  <p class="sub">Três modelos para os três primeiros passos.</p>
 
   <div class="prompt" id="p-claudemd">
-    <h3>1. Modelo de CLAUDE.md para quem nêÂ£o programa</h3>
-    <p>Na aba Code, com a sua pasta aberta, peêÂ§a: ê¢â¬Åcrie um arquivo CLAUDE.md nesta pasta com o texto abaixoê¢â¬Â. Troque os colchetes antes. No navegador, cole o mesmo texto nas instruêÂ§êÂµes de um Projeto.</p>
+    <h3>1. Modelo de CLAUDE.md para quem não programa</h3>
+    <p>Na aba Code, com a sua pasta aberta, peça: “crie um arquivo CLAUDE.md nesta pasta com o texto abaixo”. Troque os colchetes antes. No navegador, cole o mesmo texto nas instruções de um Projeto.</p>
 <pre><span class="k"># Quem sou</span>
-Sou [profissêÂ£o] em [cidade]. Atendo [tipo de cliente].
+Sou [profissão] em [cidade]. Atendo [tipo de cliente].
 
 <span class="k"># Como responder</span>
-- PortuguêÂªs simples, frases curtas, sem jargêÂ£o.
-- Quando faltar informaêÂ§êÂ£o, pergunte antes de inventar.
+- Português simples, frases curtas, sem jargão.
+- Quando faltar informação, pergunte antes de inventar.
 - Valores em reais, datas em dd/mm/aaaa.
 
 <span class="k"># Regras que nunca quebram</span>
 - Nunca enviar, apagar ou pagar nada sem eu aprovar.
-- Dados de clientes ficam nesta pasta; nêÂ£o copie para outro lugar.
+- Dados de clientes ficam nesta pasta; não copie para outro lugar.
 
-<span class="k"># Onde estêÂ£o as coisas</span>
+<span class="k"># Onde estão as coisas</span>
 - Modelos de documento: pasta [modelos/]
 - Planilha principal: [arquivo.xlsx]</pre>
   </div>
 
   <div class="prompt" id="p-skill">
     <h3>2. Transformar um pedido repetido em skill</h3>
-    <p>Cole na aba Code depois de fazer a tarefa uma vez com o Claude, na mesma conversa. A skill vira um arquivo na sua pasta e, dali em diante, vocêÂª chama com <code>/nome-curto</code>.</p>
-<pre>Acabamos de fazer [a tarefa, ex.: o orêÂ§amento do cliente].
-Eu faêÂ§o isso toda semana. Transforme o que fizemos numa skill
+    <p>Cole na aba Code depois de fazer a tarefa uma vez com o Claude, na mesma conversa. A skill vira um arquivo na sua pasta e, dali em diante, você chama com <code>/nome-curto</code>.</p>
+<pre>Acabamos de fazer [a tarefa, ex.: o orçamento do cliente].
+Eu faço isso toda semana. Transforme o que fizemos numa skill
 chamada /[nome-curto]:
-- escreva o SKILL.md com nome, descriêÂ§êÂ£o de quando usar e o passo a passo;
-- inclua o formato exato da saêÂ­da que eu aprovei aqui;
-- liste o que vocêÂª precisa perguntar quando faltar informaêÂ§êÂ£o;
-- nêÂ£o invente regras que eu nêÂ£o disse.
+- escreva o SKILL.md com nome, descrição de quando usar e o passo a passo;
+- inclua o formato exato da saída que eu aprovei aqui;
+- liste o que você precisa perguntar quando faltar informação;
+- não invente regras que eu não disse.
 Depois me mostre a skill e espere eu aprovar antes de salvar.</pre>
   </div>
 
   <div class="prompt" id="p-goal">
-    <h3>3. TrêÂªs exemplos de /goal com linha de chegada verificêÂ¡vel</h3>
-    <p>Digite no campo de mensagem da aba Code, com a pasta do trabalho aberta (as pastas citadas precisam existir nela). A linha de chegada boa dêÂ¡ para conferir sem opiniêÂ£o: contagem, soma, arquivo existindo.</p>
+    <h3>3. Três exemplos de /goal com linha de chegada verificável</h3>
+    <p>Digite no campo de mensagem da aba Code, com a pasta do trabalho aberta (as pastas citadas precisam existir nela). A linha de chegada boa dá para conferir sem opinião: contagem, soma, arquivo existindo.</p>
 <pre><span class="c"># Contador</span>
 /goal a planilha notas-outubro.xlsx tem uma linha para cada um dos PDFs
 da pasta notas/ e a soma da coluna Valor bate com o total do arquivo extrato-outubro.pdf
 
-<span class="c"># ClêÂ­nica</span>
+<span class="c"># Clínica</span>
 /goal cada um dos 12 procedimentos da lista tem um folheto de cuidados
-em PDF na pasta folhetos/, com no mêÂ¡ximo 1 pêÂ¡gina cada
+em PDF na pasta folhetos/, com no máximo 1 página cada
 
 <span class="c"># Professor</span>
-/goal as 8 aulas do bimestre têÂªm plano, exercêÂ­cio e gabarito na pasta
+/goal as 8 aulas do bimestre têm plano, exercício e gabarito na pasta
 bimestre-4/, e o arquivo indice.md lista as 8</pre>
   </div>
 </div></section>
 
 <section id="videos"><div class="wrap">
-  <span class="chip">VêÂ­deos</span>
+  <span class="chip">Vídeos</span>
   <h2>Assista</h2>
-  <p class="sub">O explicativo completo e a versêÂ£o curta para celular.</p>
+  <p class="sub">O explicativo completo e a versão curta para celular.</p>
   <div class="grid g2">
     <div class="card">
       <h3>Explicativo: os 25 conceitos</h3>
@@ -501,7 +500,7 @@ bimestre-4/, e o arquivo indice.md lista as 8</pre>
       <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/eVt7RHdGObM" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px"></iframe></div>
     </div>
     <div class="card">
-      <h3>VersêÂ£o curta</h3>
+      <h3>Versão curta</h3>
       <!-- VIDEO-RTEX -->
       <div class="video v916"><iframe src="https://www.youtube-nocookie.com/embed/cokjkBLe8mY" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture" allowfullscreen style="width:100%;height:100%;border:0;border-radius:12px"></iframe></div>
     </div>
@@ -510,14 +509,14 @@ bimestre-4/, e o arquivo indice.md lista as 8</pre>
 
 <footer>
   <div class="wrap">
-    <div class="pill">Conferido em 01/11/2026</div><div class="pill">PT êÂ· EN êÂ· ES</div><div class="pill">ConteêÂºdo aberto e gratuito</div>
-    <p style="margin-top:18px">DocumentaêÂ§êÂ£o oficial:
-      <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> êÂ·
-      <a href="https://code.claude.com/docs" target="_blank" rel="noopener">code.claude.com/docs</a> êÂ·
+    <div class="pill">Conferido em 01/11/2026</div><div class="pill">PT · EN · ES</div><div class="pill">Conteúdo aberto e gratuito</div>
+    <p style="margin-top:18px">Documentação oficial:
+      <a href="https://claude.com/pricing" target="_blank" rel="noopener">claude.com/pricing</a> ·
+      <a href="https://code.claude.com/docs" target="_blank" rel="noopener">code.claude.com/docs</a> ·
       <a href="https://support.claude.com" target="_blank" rel="noopener">support.claude.com</a></p>
-    <p>Claude em 25 conceitos êÂ· guia independente, nêÂ£o êÂ© da Anthropic êÂ·
-      <a href="https://github.com/linnoff88-dev/arckhe-claude-25-conceitos">linnoff88-dev/claude-25-conceitos</a> êÂ·
-      <a href="https://linnoff88-dev.github.io/arckhe-ai/">ARCKHÉ AI</a></p>
+    <p>Claude em 25 conceitos · guia independente, não é da Anthropic ·
+      <a href="https://github.com/inematds/claude-25-conceitos">linnoff88-dev/claude-25-conceitos</a> ·
+      <a href="https://linnoff88-dev.github.io/arckhe-claude-25-conceitos">ARCKHÉ AI.CLUB</a></p>
   </div>
 </footer>
 
@@ -525,10 +524,10 @@ bimestre-4/, e o arquivo indice.md lista as 8</pre>
   (function(){
     var KEY='claude-25-conceitos-theme';
     var b=document.body, t=document.getElementById('themeToggle');
-    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='ê¢Ëâ¬ê¯Â¸Â'; }
+    if(localStorage.getItem(KEY)==='light'){ b.classList.add('light'); t.textContent='☀️'; }
     t.addEventListener('click',function(){
       var light=b.classList.toggle('light');
-      t.textContent=light?'ê¢Ëâ¬ê¯Â¸Â':'ê°Å¸Åâ¢';
+      t.textContent=light?'☀️':'🌙';
       localStorage.setItem(KEY, light?'light':'dark');
     });
   })();
