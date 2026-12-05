@@ -1,6 +1,6 @@
 # Los 25 conceptos de Claude para quienes no programan
 
-[![Los 25 conceptos de Claude](guia/assets/banner-es.jpg)](https://inematds.github.io/claude-25-conceitos/guia/es/)
+[![Los 25 conceptos de Claude](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Esta guía explica, en lenguaje simple, los 25 recursos de Claude (el asistente 
 
 ## 📖 Guía
 
-Página completa: **https://inematds.github.io/claude-25-conceitos/guia/es/**
+Página completa: **https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/es/**
 
 ## Las 5 partes
 
@@ -29,13 +29,13 @@ Datos verificados en las páginas oficiales (claude.com, code.claude.com, suppor
 | # | Paso | Quién lo hace | Comando / dónde |
 |---|---|---|---|
 | 1 | Recopilar y verificar los datos en las páginas oficiales (qué está confirmado, qué difiere o qué no se encontró) | 🧠 sesión | `longrun/<data>-claude-25-conceitos/FATOS.md` (en el proyecto wifi) |
-| 2 | Generar la portada y el arte de hero | ⚙️ script (Codex image_gen) | `node ~/.claude/skills/capa-inema/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
+| 2 | Generar la portada y el arte de hero | ⚙️ script (Codex image_gen) | `node ~/.claude/skills/capa-arckhé/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
 | 3 | Generar los 6 banners (live + grade × PT/EN/ES) | ⚙️ script (Codex image_gen) | `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . ... [--estilo grade] [--lang en\|es]` |
 | 4 | Escribir la guía en PT (25 tarjetas `data-conceito`, planes, 3 pasos, prompts, videos) | 🧠 sesión | `guia/index.html` |
-| 5 | Traducir a EN y ES | 🤖 traductor central (Codex con suscripción) | `inema-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
+| 5 | Traducir a EN y ES | 🤖 traductor central (Codex con suscripción) | `arckhe-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
 | 6 | Verificar: 25 conceptos en cada idioma, nada de fuentes externas, sin texto en PT sobrante | ⚙️ script | `grep -c 'data-conceito' guia/index.html guia/en/index.html guia/es/index.html` |
 | 7 | Publicar (commit + push; GitHub Actions publica Pages) | 🧠 sesión | `git push` → `.github/workflows/pages.yml` |
-| 8 | Comprobar que esté disponible (PT/EN/ES responden 200) y tomar capturas para móvil y escritorio | ⚙️ script | `curl -sI https://inematds.github.io/claude-25-conceitos/guia/` |
+| 8 | Comprobar que esté disponible (PT/EN/ES responden 200) y tomar capturas para móvil y escritorio | ⚙️ script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/` |
 | 9 | Añadir los enlaces de los videos cuando estén disponibles | 🧠 sesión | reemplazar los marcadores `<!-- VIDEO-EXPLICA -->` y `<!-- VIDEO-RTEX -->` en los 3 idiomas |
 
 ## Licencia y aviso
