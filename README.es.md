@@ -35,9 +35,9 @@ Datos verificados en las páginas oficiales (claude.com, code.claude.com, suppor
 | 5 | Traducir a EN y ES | 🤖 traductor central (Codex con suscripción) | `arckhe-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
 | 6 | Verificar: 25 conceptos en cada idioma, nada de fuentes externas, sin texto en PT sobrante | ⚙️ script | `grep -c 'data-conceito' guia/index.html guia/en/index.html guia/es/index.html` |
 | 7 | Publicar (commit + push; GitHub Actions publica Pages) | 🧠 sesión | `git push` → `.github/workflows/pages.yml` |
-| 8 | Comprobar que esté disponible (PT/EN/ES responden 200) y tomar capturas para móvil y escritorio | ⚙️ script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/` |
+| 8 | Comprobar que esté disponible (PT/EN/ES responden 200) y tomar capturas para móvil y escritorio | ⚙️ script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/ |
 | 9 | Añadir los enlaces de los videos cuando estén disponibles | 🧠 sesión | reemplazar los marcadores `<!-- VIDEO-EXPLICA -->` y `<!-- VIDEO-RTEX -->` en los 3 idiomas |
 
 ## Licencia y aviso
 
-Contenido abierto y gratuito de [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos). Guía independiente; no es material oficial de Anthropic.
+Contenido abierto y gratuito de [ARCKHÉ AI.CLUB](https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/). Guía independiente; no es material oficial de Anthropic.

@@ -35,7 +35,7 @@ Fatos conferidos nas páginas oficiais (claude.com, code.claude.com, support.cla
 | 5 | Traduzir para EN e ES | 🤖 tradutor central (Codex pela assinatura) | `arckhe-traduz < pedido.txt -o guia/en/index.html` (idem `es`) |
 | 6 | Verificar: 25 conceitos em cada idioma, nada de fonte externa, sem texto PT sobrando | ⚙️ script | `grep -c 'data-conceito' guia/index.html guia/en/index.html guia/es/index.html` |
 | 7 | Publicar (commit + push; o GitHub Actions sobe o Pages) | 🧠 sessão | `git push` → `.github/workflows/pages.yml` |
-| 8 | Conferir no ar (PT/EN/ES respondem 200) e print mobile/desktop | ⚙️ script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/` |
+| 8 | Conferir no ar (PT/EN/ES respondem 200) e print mobile/desktop | ⚙️ script | `curl -sI https://linnoff88-dev.github.io/arckhe-claude-25-conceitos/guia/ |
 | 9 | Pôr os links dos vídeos quando saírem | 🧠 sessão | trocar os marcadores `<!-- VIDEO-EXPLICA -->` e `<!-- VIDEO-RTEX -->` nos 3 idiomas |
 
 ## Licença e aviso
