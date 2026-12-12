@@ -29,7 +29,7 @@ Datos verificados en las páginas oficiales (claude.com, code.claude.com, suppor
 | # | Paso | Quién lo hace | Comando / dónde |
 |---|---|---|---|
 | 1 | Recopilar y verificar los datos en las páginas oficiales (qué está confirmado, qué difiere o qué no se encontró) | 🧠 sesión | `longrun/<data>-claude-25-conceitos/FATOS.md` (en el proyecto wifi) |
-| 2 | Generar la portada y el arte de hero | ⚙️ script (Codex image_gen) | `node ~/.claude/skills/capa-arckhé/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
+| 2 | Generar la portada y el arte de hero | ⚙️ script (Codex image_gen) | `node ~/.claude/skills/capa-ARCKHÉ/assets/gerar-capa.cjs --repo . --title "Os 25 conceitos do Claude" --cat Guia --save-raw guia/assets/hero.png --gerador auto` |
 | 3 | Generar los 6 banners (live + grade × PT/EN/ES) | ⚙️ script (Codex image_gen) | `bash ~/.claude/skills/projetos-landing-guia/assets/gerar-banner.sh --repo . ... [--estilo grade] [--lang en\|es]` |
 | 4 | Escribir la guía en PT (25 tarjetas `data-conceito`, planes, 3 pasos, prompts, videos) | 🧠 sesión | `guia/index.html` |
 | 5 | Traducir a EN y ES | 🤖 traductor central (Codex con suscripción) | `arckhe-traduz < pedido.txt -o guia/en/index.html` (lo mismo para `es`) |
